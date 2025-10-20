@@ -5,9 +5,9 @@ import HeroSection from '@/components/HeroSection';
 import ImageLoop from '@/components/ImageLoop';
 import MusicConsentPopup from '@/components/MusicConsentPopup';
 // Cover images and video from attached assets
-import cover1Image from '@assets/cover1_1760696719373.jpg';
-import cover2Image from '@assets/cover2_1760696719372.jpg';
-import cover3Image from '@assets/cover3_1760696719371.jpg';
+import cover1Image from '@assets/prenup2_1760974002693.jpg';
+import cover2Image from '@assets/prenup3_1760974002694.jpg';
+import cover3Image from '@assets/prenup5_1760974002697.jpg';
 import CountdownSection from '@/components/CountdownSection';
 import StorySection from '@/components/StorySection';
 import ScrollTriggeredTimeline from '@/components/ScrollTriggeredTimeline';
