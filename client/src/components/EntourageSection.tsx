@@ -61,17 +61,17 @@ const EntourageSection = () => {
             <h3 className="font-display italic text-lg text-primary mb-4" data-testid="heading-secondary-sponsors">Secondary Sponsors</h3>
             <div className="grid grid-cols-3 gap-6">
               <div data-testid="section-candle">
-                <h4 className="font-normal italic text-xs text-primary mb-1">Candle</h4>
+                <h4 className="font-semibold italic text-xs text-primary mb-1">Candle</h4>
                 <p className="text-primary/80 font-normal italic text-xs">Donard E. Paquit</p>
                 <p className="text-primary/80 font-normal italic text-xs">Gemma V. Manalo</p>
               </div>
               <div data-testid="section-veil">
-                <h4 className="font-normal italic text-xs text-primary mb-1">Veil</h4>
+                <h4 className="font-semibold italic text-xs text-primary mb-1">Veil</h4>
                 <p className="text-primary/80 font-normal italic text-xs">Alex Fidel R. Diaz II</p>
                 <p className="text-primary/80 font-normal italic text-xs">Lea Marie M. Tatlonghari</p>
               </div>
               <div data-testid="section-cord">
-                <h4 className="font-normal italic text-xs text-primary mb-1">Cord</h4>
+                <h4 className="font-semibold italic text-xs text-primary mb-1">Cord</h4>
                 <p className="text-primary/80 font-normal italic text-xs">Hennessy Dy Casaclang</p>
                 <p className="text-primary/80 font-normal italic text-xs">Adria Karla A. Casaclang</p>
               </div>
@@ -139,17 +139,22 @@ const EntourageSection = () => {
           {/* Bearers - 3 COLUMNS */}
           <div className="grid grid-cols-3 gap-6">
             <div data-testid="section-coin-bearer">
-              <h4 className="font-normal italic text-xs text-primary mb-1">Coin Bearer</h4>
+              <h4 className="font-semibold italic text-xs text-primary mb-1">Coin Bearer</h4>
               <p className="text-primary/80 font-normal italic text-xs">Gab Antony D. Ramirez</p>
             </div>
             <div data-testid="section-ring-bearer">
-              <h4 className="font-normal italic text-xs text-primary mb-1">Ring Bearer</h4>
+              <h4 className="font-semibold italic text-xs text-primary mb-1">Ring Bearer</h4>
               <p className="text-primary/80 font-normal italic text-xs">Rein Vincent M. Tatlonghari</p>
             </div>
             <div data-testid="section-bible-bearer">
-              <h4 className="font-normal italic text-xs text-primary mb-1">Bible Bearer</h4>
+              <h4 className="font-semibold italic text-xs text-primary mb-1">Bible Bearer</h4>
               <p className="text-primary/80 font-normal italic text-xs">Marcus Antonio L. Evidente</p>
             </div>
+          </div>
+
+          {/* Wedding Coordinator */}
+          <div className="text-center mt-8" data-testid="section-coordinator">
+            <p className="text-primary/80 font-normal italic text-xs">Prof. Mariflor J. Gatchalian, RPsy</p>
           </div>
         </motion.div>
       </div>
