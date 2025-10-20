@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 
-import guestsImage from "@assets/3d19562a-9b12-49b1-8de5-10dea1b2f291_1760702376923.png";
-import principalSponsorsImage from "@assets/image_1760702400883.png";
+import guestsImage from "@assets/Gemini_Generated_Image_1op7lb1op7lb1op7_1760949228516.png";
+import principalSponsorsImage from "@assets/entourage_1760949053981.webp";
 
 const DressCodeSection = () => {
   return (
