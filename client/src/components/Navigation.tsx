@@ -15,15 +15,16 @@ const Navigation = () => {
   const [isVisible, setIsVisible] = useState(false);
 
   const navItems = [
-    { name: 'Our Moments', href: '#slideshow' },
     { name: 'Countdown', href: '#countdown' },
-    { name: 'Our Commitment', href: '#story' },
+    { name: 'Our Moments', href: '#slideshow' },
+    { name: 'Our Story', href: '#story' },
     { name: 'Timeline', href: '#timeline' },
     { name: 'Venue', href: '#venue' },
-    { name: 'Entourage', href: '#entourage' },
     { name: 'Dress Code', href: '#dresscode' },
+    { name: 'Hashtag & Gifts', href: '#hashtag-gifts' },
     { name: 'Prenup Photos', href: '#prenup-photos' },
-    { name: 'RSVP', href: 'https://aldous-laika-rsvp.replit.app' }
+    { name: 'Entourage', href: '#entourage' },
+    { name: 'RSVP', href: '#rsvp' }
   ];
 
   useEffect(() => {
@@ -112,7 +113,7 @@ const Navigation = () => {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <img src={Gemini_Generated_Image_w3m1biw3m1biw3m1_removebg_preview} alt="I&R" className="h-12 w-12 object-contain" />
+            <img src={Gemini_Generated_Image_w3m1biw3m1biw3m1_removebg_preview} alt="A&J" className="h-12 w-12 object-contain" />
           </div>
 
           {/* Desktop Navigation */}
