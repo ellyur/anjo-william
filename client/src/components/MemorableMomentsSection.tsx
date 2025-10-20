@@ -3,19 +3,19 @@ import { motion } from 'framer-motion';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
 import { X } from 'lucide-react';
 
-// Prenup photos
-import prenup1 from '@assets/prenup_1760696719364.jpg';
-import prenup2 from '@assets/lovestory3_1760973878049.jpg';
-import prenup3 from '@assets/lovestory2_1760973878048.jpg';
-import prenup4 from '@assets/beloved_1760696719370.jpg';
-import prenup5 from '@assets/lovestory1_1760973878047.png';
-import prenup6 from '@assets/photo_2025-10-17_18-19-49 (2)_1760696719367.jpg';
-import prenup7 from '@assets/photo_2025-10-17_18-19-49_1760696719368.jpg';
-import prenup8 from '@assets/image-loop_1760696719372.jpg';
-import prenup9 from '@assets/hero section_1760696719365.jpg';
-import prenup10 from '@assets/imageloop1_1760696719373.jpg';
-import prenup11 from '@assets/imageloop2_1760696719372.jpg';
-import prenup12 from '@assets/imageloop3_1760696719371.jpg';
+// Prenup photos - Cover images
+import prenup1 from '@assets/prenup2_1760974002693.jpg';
+import prenup2 from '@assets/prenup3_1760974002694.jpg';
+import prenup3 from '@assets/prenup5_1760974002697.jpg';
+import prenup4 from '@assets/prenup2_1760974002693.jpg';
+import prenup5 from '@assets/prenup3_1760974002694.jpg';
+import prenup6 from '@assets/prenup5_1760974002697.jpg';
+import prenup7 from '@assets/prenup2_1760974002693.jpg';
+import prenup8 from '@assets/prenup3_1760974002694.jpg';
+import prenup9 from '@assets/prenup5_1760974002697.jpg';
+import prenup10 from '@assets/prenup2_1760974002693.jpg';
+import prenup11 from '@assets/prenup3_1760974002694.jpg';
+import prenup12 from '@assets/prenup5_1760974002697.jpg';
 
 const MemorableMomentsSection = () => {
   const [selectedImage, setSelectedImage] = useState<number | null>(null);

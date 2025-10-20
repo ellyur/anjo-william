@@ -93,8 +93,22 @@ const RusticInvitationReveal = ({ animationsEnabled }: RusticInvitationRevealPro
             {/* Handwritten-style caption */}
             <div className="mt-4 text-center">
               <p 
-                className="text-gray-600 italic text-[18px]"
-                style={{ fontFamily: 'Brush Script MT, cursive' }}
+                className="italic text-[18px]"
+                style={{ 
+                  fontFamily: 'Brush Script MT, cursive',
+                  ...(polaroid.alt === 'Groom' 
+                    ? { color: '#8B1538' } 
+                    : polaroid.alt === 'Bride' 
+                    ? { color: '#001f3f' }
+                    : polaroid.alt === 'Couple'
+                    ? { 
+                        background: 'linear-gradient(90deg, #8B1538 0%, #001f3f 100%)',
+                        WebkitBackgroundClip: 'text',
+                        WebkitTextFillColor: 'transparent',
+                        backgroundClip: 'text'
+                      }
+                    : { color: '#4B5563' })
+                }}
               >
                 {polaroid.alt}
               </p>

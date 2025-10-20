@@ -1,10 +1,10 @@
 import { useAnimationContext } from '@/contexts/AnimationContext';
 
-// Image loop images - Prenup photos
-import imageLoop1 from '@assets/prenup2_1760973603706.jpg';
-import imageLoop2 from '@assets/prenup3_1760973603707.jpg';
-import imageLoop3 from '@assets/prenup4_1760973603707.jpg';
-import imageLoop4 from '@assets/prenup5_1760973603708.jpg';
+// Image loop images - Cover photos
+import imageLoop1 from '@assets/prenup2_1760974002693.jpg';
+import imageLoop2 from '@assets/prenup3_1760974002694.jpg';
+import imageLoop3 from '@assets/prenup5_1760974002697.jpg';
+import imageLoop4 from '@assets/prenup2_1760974002693.jpg';
 
 const ImageLoop = () => {
   const { animationsEnabled } = useAnimationContext();
