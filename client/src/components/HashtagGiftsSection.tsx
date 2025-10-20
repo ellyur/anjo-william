@@ -16,7 +16,6 @@ const HashtagGiftsSection = () => {
         <div className="absolute top-1/4 right-1/4 w-64 h-64 border border-primary/30 rounded-full"></div>
         <div className="absolute bottom-1/4 left-1/4 w-48 h-48 border border-primary/30 rounded-full"></div>
       </div>
-
       <div className="max-w-4xl mx-auto relative z-10 space-y-12">
         {/* Oh Snap! Section */}
         <motion.div 
@@ -129,9 +128,7 @@ const HashtagGiftsSection = () => {
               <div className="space-y-1 text-center">
                 <div>
                   <p className="text-sm text-foreground/70">Account Number</p>
-                  <p className="text-lg font-semibold text-foreground" data-testid="text-gifts-gcash-number">
-                    0956-9262818
-                  </p>
+                  <p className="text-lg font-semibold text-foreground" data-testid="text-gifts-gcash-number">09123456789</p>
                 </div>
                 <div>
                   <p className="text-sm text-foreground/70">Account Name</p>
