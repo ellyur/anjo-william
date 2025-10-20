@@ -151,11 +151,6 @@ const EntourageSection = () => {
               <p className="text-primary/80 font-normal italic text-xs">Marcus Antonio L. Evidente</p>
             </div>
           </div>
-
-          {/* Wedding Coordinator */}
-          <div className="text-center mt-8" data-testid="section-coordinator">
-            <p className="text-primary/80 font-normal italic text-xs">Prof. Mariflor J. Gatchalian, RPsy</p>
-          </div>
         </motion.div>
       </div>
     </motion.section>
