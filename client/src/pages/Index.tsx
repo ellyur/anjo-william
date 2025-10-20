@@ -86,7 +86,7 @@ const Index = () => {
         data-testid="background-audio"
       >
         <source
-          src="https://res.cloudinary.com/dkazjosk5/video/upload/v1760704595/ytmp3free.cc_ed-sheeran-perfect-youtubemp3free.org_qarruk.mp3"
+          src="https://res.cloudinary.com/dkazjosk5/video/upload/v1760975379/ytmp3free.cc_both-sides-now-joni-mitchell-orchestral-arrangement-youtubemp3free.org_syv9d9.mp3"
           type="audio/mpeg"
         />
         Your browser does not support the audio element.
