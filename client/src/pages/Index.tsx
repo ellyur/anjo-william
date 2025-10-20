@@ -20,6 +20,7 @@ import MemorableMomentsSection from '@/components/MemorableMomentsSection';
 import FAQSection from '@/components/FAQSection';
 import Footer from '@/components/Footer';
 import CoverSection from '@/components/CoverSection';
+import YouTubeCoverSection from '@/components/YouTubeCoverSection';
 import InvitationRevealSection from '@/components/InvitationRevealSection';
 import MusicControl from '@/components/MusicControl';
 import { AnimationContext } from '@/contexts/AnimationContext';
@@ -113,6 +114,10 @@ const Index = () => {
             alt="Isabel & Rustin Wedding Cover Image 1"
           />
           <ScrollTriggeredTimeline />
+          <YouTubeCoverSection 
+            videoId="CQG8bRDr5X0"
+            title="Save the Date Video"
+          />
           <VenueSection />
           <CoverSection
             imageUrl={cover2Image}
