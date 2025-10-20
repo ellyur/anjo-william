@@ -1,7 +1,7 @@
 import { TypeAnimation } from 'react-type-animation';
 import { useState } from 'react';
 import { useAnimationContext } from '@/contexts/AnimationContext';
-import heroImage from '@assets/hero section_1760698055792.jpg';
+import heroImage from '@assets/prenup2_1760973543417.jpg';
 
 const HeroSection = () => {
   const [showElements, setShowElements] = useState(false);
@@ -14,7 +14,7 @@ const HeroSection = () => {
       {/* Image Background */}
       <img
         src={heroImage}
-        alt="Beautiful Bantayan"
+        alt="Anjo and Joanna"
         className="absolute inset-0 w-full h-full object-cover"
         style={{ objectPosition: 'center' }}
       />
