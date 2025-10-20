@@ -13,9 +13,9 @@ import {
 } from "@/components/ui/dialog";
 
 // Import new images
-import promiseImage from '@assets/soulmates_1760696719368.jpg';
-import futureImage from '@assets/forever_1760696719369.jpg';
-import familyImage from '@assets/image-loop_1760702308754.jpg';
+import promiseImage from '@assets/lovestory1_1760975040976.png';
+import futureImage from '@assets/lovestory2_1760975040977.jpg';
+import familyImage from '@assets/lovestory3_1760975040978.jpg';
 
 // Register GSAP plugin
 gsap.registerPlugin(ScrollTrigger);

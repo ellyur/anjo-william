@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 
-import guestsImage from "@assets/Gemini_Generated_Image_1op7lb1op7lb1op7_1760949228516.png";
+import guestsImage from "@assets/Gemini_Generated_Image_u53kbdu53kbdu53k_1760974876906.png";
 import principalSponsorsImage from "@assets/aa305ecc-5b27-45b2-87d2-307d16e719ac_1760949399416.png";
 
 const DressCodeSection = () => {
