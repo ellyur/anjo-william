@@ -27,103 +27,32 @@ const EntourageSection = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: "easeOut", delay: 8.8 }}
         >
-          {/* Officiating Priest */}
-          <div data-testid="section-officiant">
-            <h3 className="font-display italic text-lg text-primary mb-2">Officiating Priest</h3>
-            <p className="text-primary/80 font-normal italic text-xs">Father Mhar Balili</p>
-          </div>
-
-          {/* Groom & Bride - MEN LEFT, WOMEN RIGHT */}
-          <div className="grid grid-cols-2 gap-8">
-            <div data-testid="section-groom">
-              <h3 className="font-display italic text-sm text-primary mb-2">Groom</h3>
-              <p className="text-primary/80 font-normal italic text-xs">Anjo</p>
-            </div>
-            <div data-testid="section-bride">
-              <h3 className="font-display italic text-sm text-primary mb-2">Bride</h3>
-              <p className="text-primary/80 font-normal italic text-xs">Joanna</p>
-            </div>
-          </div>
-
-          {/* Principal Sponsors - MEN LEFT, WOMEN RIGHT */}
+          {/* Parents - MEN LEFT, WOMEN RIGHT */}
           <div>
-            <h3 className="font-display italic text-lg text-primary mb-4" data-testid="heading-principal-sponsors">Principal Sponsors</h3>
+            <h3 className="font-display italic text-lg text-primary mb-4" data-testid="heading-parents">Parents</h3>
             <div className="grid grid-cols-2 gap-x-8 gap-y-0.5">
-              <p className="text-primary/80 font-normal italic text-xs">Alan Abuton</p>
-              <p className="text-primary/80 font-normal italic text-xs">Rachel Abuton</p>
-              <p className="text-primary/80 font-normal italic text-xs">Arnel Barete</p>
-              <p className="text-primary/80 font-normal italic text-xs">Brenda Barete</p>
-              <p className="text-primary/80 font-normal italic text-xs">Eden Ike Pardillada</p>
-              <p className="text-primary/80 font-normal italic text-xs">Juvy Pardillada</p>
-              <p className="text-primary/80 font-normal italic text-xs">Anthony Batiquin</p>
-              <p className="text-primary/80 font-normal italic text-xs">Kareen Batiquin</p>
-              <p className="text-primary/80 font-normal italic text-xs">Anecito Akuino</p>
-              <p className="text-primary/80 font-normal italic text-xs">Lebie Jade Alkuino</p>
-              <p className="text-primary/80 font-normal italic text-xs">Salvador Niño Codoy</p>
-              <p className="text-primary/80 font-normal italic text-xs">Julieta Codoy</p>
-              <p className="text-primary/80 font-normal italic text-xs">Welber Turno</p>
-              <p className="text-primary/80 font-normal italic text-xs">Richel Turno</p>
-              <p className="text-primary/80 font-normal italic text-xs">Tiborcio Borja</p>
-              <p className="text-primary/80 font-normal italic text-xs">Susan Borja</p>
-              <p className="text-primary/80 font-normal italic text-xs">Bernie Rallos</p>
-              <p className="text-primary/80 font-normal italic text-xs">Maria Gina Rallos</p>
-              <p className="text-primary/80 font-normal italic text-xs">Rey Pelayo</p>
-              <p className="text-primary/80 font-normal italic text-xs">Leoncia Pelayo</p>
-              <p className="text-primary/80 font-normal italic text-xs">Edward Martin</p>
-              <p className="text-primary/80 font-normal italic text-xs">Ma. Teresa Martin</p>
-              <p className="text-primary/80 font-normal italic text-xs">Captain Gremar Barete</p>
-              <p className="text-primary/80 font-normal italic text-xs">Jean Barete</p>
-              <p className="text-primary/80 font-normal italic text-xs">Dr. Cristopher Codoy</p>
-              <p className="text-primary/80 font-normal italic text-xs">Meiji Tan</p>
-              <p className="text-primary/80 font-normal italic text-xs">Marcelo Cabonita</p>
-              <p className="text-primary/80 font-normal italic text-xs">Emly Cabonita</p>
+              <p className="text-primary/80 font-normal italic text-xs">Jolly N. Perico</p>
+              <p className="text-primary/80 font-normal italic text-xs">Renato M. Tatlonghari</p>
+              <p className="text-primary/80 font-normal italic text-xs">Arlene Perico</p>
+              <p className="text-primary/80 font-normal italic text-xs">Leslie M. Tatlonghari</p>
             </div>
+          </div>
+
+          {/* Grand Parent */}
+          <div data-testid="section-grandparent">
+            <h3 className="font-display italic text-lg text-primary mb-2">Grand Parent</h3>
+            <p className="text-primary/80 font-normal italic text-xs">Teresita T. Añonuevo</p>
           </div>
 
           {/* Best Man & Maid of Honor - MEN LEFT, WOMEN RIGHT */}
           <div className="grid grid-cols-2 gap-8">
             <div data-testid="section-best-man">
               <h4 className="font-display italic text-sm text-primary mb-2">Best Man</h4>
-              <p className="text-primary/80 font-normal italic text-xs">Albert Lamonte</p>
+              <p className="text-primary/80 font-normal italic text-xs">Jose Lorenzo B. Añonuevo</p>
             </div>
             <div data-testid="section-maid-honor">
               <h4 className="font-display italic text-sm text-primary mb-2">Maid of Honor</h4>
-              <p className="text-primary/80 font-normal italic text-xs">Lelac Lamonte</p>
-            </div>
-          </div>
-
-          {/* Groomsmen & Bridesmaids - MEN LEFT, WOMEN RIGHT */}
-          <div className="grid grid-cols-2 gap-8">
-            <div data-testid="section-groomsmen">
-              <h4 className="font-display italic text-sm text-primary mb-2">Groomsmen</h4>
-              <p className="text-primary/80 font-normal italic text-xs">Kinth Dictado</p>
-              <p className="text-primary/80 font-normal italic text-xs">Jhonrey Jotojot</p>
-              <p className="text-primary/80 font-normal italic text-xs">Glenn Ford Pacaldo</p>
-              <p className="text-primary/80 font-normal italic text-xs">Patrick Anthony Pañares</p>
-            </div>
-            <div data-testid="section-bridesmaids">
-              <h4 className="font-display italic text-sm text-primary mb-2">Bridesmaids</h4>
-              <p className="text-primary/80 font-normal italic text-xs">Lora Mae Dictado</p>
-              <p className="text-primary/80 font-normal italic text-xs">Stella Mae Jotojot</p>
-              <p className="text-primary/80 font-normal italic text-xs">Katrina Mirambel</p>
-              <p className="text-primary/80 font-normal italic text-xs">Catherine Cabonita</p>
-            </div>
-          </div>
-
-          {/* Junior Groomsmen & Bridesmaids - MEN LEFT, WOMEN RIGHT */}
-          <div className="grid grid-cols-2 gap-8">
-            <div data-testid="section-junior-groomsmen">
-              <h4 className="font-display italic text-sm text-primary mb-2">Junior Groomsmen</h4>
-              <p className="text-primary/80 font-normal italic text-xs">Aiziah Zach Nacua</p>
-              <p className="text-primary/80 font-normal italic text-xs">Albert Gabrielle Lamonte</p>
-              <p className="text-primary/80 font-normal italic text-xs">Aloheim Niño Gabriel Lamonte</p>
-            </div>
-            <div data-testid="section-junior-bridesmaids">
-              <h4 className="font-display italic text-sm text-primary mb-2">Junior Bridesmaids</h4>
-              <p className="text-primary/80 font-normal italic text-xs">Aizen Skylar Nacua</p>
-              <p className="text-primary/80 font-normal italic text-xs">Jemimah Nacua</p>
-              <p className="text-primary/80 font-normal italic text-xs">Ashley Gail Divine Borja</p>
-              <p className="text-primary/80 font-normal italic text-xs">Trisha Driane Cansancio</p>
+              <p className="text-primary/80 font-normal italic text-xs">Sharlene A. Perico</p>
             </div>
           </div>
 
@@ -133,45 +62,93 @@ const EntourageSection = () => {
             <div className="grid grid-cols-3 gap-6">
               <div data-testid="section-candle">
                 <h4 className="font-normal italic text-xs text-primary mb-1">Candle</h4>
-                <p className="text-primary/80 font-normal italic text-xs">Rengelle Delos Reyes</p>
-                <p className="text-primary/80 font-normal italic text-xs">Dave Joseph Delos Reyes</p>
-              </div>
-              <div data-testid="section-cord">
-                <h4 className="font-normal italic text-xs text-primary mb-1">Cord</h4>
-                <p className="text-primary/80 font-normal italic text-xs">Reich Nicole Nacua</p>
-                <p className="text-primary/80 font-normal italic text-xs">Jay Rick Nacua</p>
+                <p className="text-primary/80 font-normal italic text-xs">Donard E. Paquit</p>
+                <p className="text-primary/80 font-normal italic text-xs">Gemma V. Manalo</p>
               </div>
               <div data-testid="section-veil">
                 <h4 className="font-normal italic text-xs text-primary mb-1">Veil</h4>
-                <p className="text-primary/80 font-normal italic text-xs">Rojie Daryll Cansancio</p>
-                <p className="text-primary/80 font-normal italic text-xs">Teresita Cansancio</p>
+                <p className="text-primary/80 font-normal italic text-xs">Alex Fidel R. Diaz II</p>
+                <p className="text-primary/80 font-normal italic text-xs">Lea Marie M. Tatlonghari</p>
               </div>
+              <div data-testid="section-cord">
+                <h4 className="font-normal italic text-xs text-primary mb-1">Cord</h4>
+                <p className="text-primary/80 font-normal italic text-xs">Hennessy Dy Casaclang</p>
+                <p className="text-primary/80 font-normal italic text-xs">Adria Karla A. Casaclang</p>
+              </div>
+            </div>
+          </div>
+
+          {/* Groomsmen & Bridesmaids - MEN LEFT, WOMEN RIGHT */}
+          <div className="grid grid-cols-2 gap-8">
+            <div data-testid="section-groomsmen">
+              <h4 className="font-display italic text-sm text-primary mb-2">Groomsmen</h4>
+              <p className="text-primary/80 font-normal italic text-xs">Anthony J. Lagasca</p>
+              <p className="text-primary/80 font-normal italic text-xs">Rene B. Dela Pena</p>
+              <p className="text-primary/80 font-normal italic text-xs">Engr. Niño Robin Mar G. Perico</p>
+              <p className="text-primary/80 font-normal italic text-xs">Joshua P. Dadis</p>
+            </div>
+            <div data-testid="section-bridesmaids">
+              <h4 className="font-display italic text-sm text-primary mb-2">Bridesmaids</h4>
+              <p className="text-primary/80 font-normal italic text-xs">Sarah Mae Motol</p>
+              <p className="text-primary/80 font-normal italic text-xs">Kysia G. Perono</p>
+              <p className="text-primary/80 font-normal italic text-xs">Renalee M. Tatlonghari</p>
+              <p className="text-primary/80 font-normal italic text-xs">Donna Mae A. De Villa</p>
+            </div>
+          </div>
+
+          {/* Principal Sponsors - MEN LEFT, WOMEN RIGHT */}
+          <div>
+            <h3 className="font-display italic text-lg text-primary mb-4" data-testid="heading-principal-sponsors">Principal Sponsors</h3>
+            <div className="grid grid-cols-2 gap-x-8 gap-y-0.5">
+              <p className="text-primary/80 font-normal italic text-xs">Atty. Hernando B. Perez</p>
+              <p className="text-primary/80 font-normal italic text-xs">Prof. Mariflor J. Gatchalian, RPsy</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mr. Adriano T. Anonuevo Jr.</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mrs. Lina B. Anonuevo</p>
+              <p className="text-primary/80 font-normal italic text-xs">Dr. Gerald G. Alday</p>
+              <p className="text-primary/80 font-normal italic text-xs">Dr. Rosvilinda M. Ozaeta</p>
+              <p className="text-primary/80 font-normal italic text-xs">Ret. Pltcol. Ruben N. Perico</p>
+              <p className="text-primary/80 font-normal italic text-xs">Dr. Lovelyn T. Matienzo</p>
+              <p className="text-primary/80 font-normal italic text-xs">Hon. Rosendo R. Eguia</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mrs. Mary Grace L. Eguia</p>
+              <p className="text-primary/80 font-normal italic text-xs">Dr. Roberto B. Rodriguez</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mrs. Nympha H. Rodriguez</p>
+              <p className="text-primary/80 font-normal italic text-xs">Dr. Jesus Fernandez</p>
+              <p className="text-primary/80 font-normal italic text-xs">Dr. Rowena Fernadez</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mr. Ruel M. Jabal</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mrs. Arlene G. Jabal</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mrs. Nellie S. Anonuevo</p>
+              <p className="text-primary/80 font-normal italic text-xs">Hon. Atty. Galeleo P. Angeles</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mr. Illuminado A. Soriano III</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mrs. Eva G. Soriano</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mr. Larry H. Valencia</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mrs. Arissa U. Navidad</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mr. Alex N. Latorre</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mrs. Ana Rowena De Villa</p>
             </div>
           </div>
 
           {/* Flower Girls */}
           <div data-testid="section-flower-girls">
             <h4 className="font-display italic text-sm text-primary mb-2">Flower Girls</h4>
-            <div className="grid grid-cols-3 gap-x-8">
-              <p className="text-primary/80 font-normal italic text-xs">Gemcy Faith Revil</p>
-              <p className="text-primary/80 font-normal italic text-xs">Sophia Grace Revil</p>
-              <p className="text-primary/80 font-normal italic text-xs">Ziamarah Grace Nacua</p>
+            <div className="grid grid-cols-2 gap-x-8">
+              <p className="text-primary/80 font-normal italic text-xs">Arielle Reina Julia Añonuevo</p>
+              <p className="text-primary/80 font-normal italic text-xs">Josel Faith M. Tatlonghari</p>
             </div>
           </div>
 
           {/* Bearers - 3 COLUMNS */}
           <div className="grid grid-cols-3 gap-6">
-            <div data-testid="section-ring-bearer">
-              <h4 className="font-normal italic text-xs text-primary mb-1">Ring Bearer</h4>
-              <p className="text-primary/80 font-normal italic text-xs">Aizee Cloude Nacua</p>
-            </div>
             <div data-testid="section-coin-bearer">
               <h4 className="font-normal italic text-xs text-primary mb-1">Coin Bearer</h4>
-              <p className="text-primary/80 font-normal italic text-xs">Liam Drake Nacua</p>
+              <p className="text-primary/80 font-normal italic text-xs">Gab Antony D. Ramirez</p>
+            </div>
+            <div data-testid="section-ring-bearer">
+              <h4 className="font-normal italic text-xs text-primary mb-1">Ring Bearer</h4>
+              <p className="text-primary/80 font-normal italic text-xs">Rein Vincent M. Tatlonghari</p>
             </div>
             <div data-testid="section-bible-bearer">
               <h4 className="font-normal italic text-xs text-primary mb-1">Bible Bearer</h4>
-              <p className="text-primary/80 font-normal italic text-xs">Davion Raffiel Delos Reyes</p>
+              <p className="text-primary/80 font-normal italic text-xs">Marcus Antonio L. Evidente</p>
             </div>
           </div>
         </motion.div>
