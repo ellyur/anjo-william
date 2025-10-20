@@ -10,6 +10,8 @@ import image_removebg_preview__5_ from "@assets/image-removebg-preview (5).png";
 
 import image_removebg_preview__6_ from "@assets/image-removebg-preview (6).png";
 
+import Gemini_Generated_Image_w3m1biw3m1biw3m1_removebg_preview from "@assets/Gemini_Generated_Image_w3m1biw3m1biw3m1-removebg-preview.png";
+
 interface RusticInvitationRevealProps {
   animationsEnabled: boolean;
 }
@@ -198,7 +200,7 @@ const RusticInvitationReveal = ({ animationsEnabled }: RusticInvitationRevealPro
               <circle cx="30" cy="30" r="24" fill="#88a580"/>
             </svg>
             <div className="absolute inset-0 flex items-center justify-center">
-              <img src={image_removebg_preview__6_} alt="I&R" className="h-16 w-16 object-contain" />
+              <img src={Gemini_Generated_Image_w3m1biw3m1biw3m1_removebg_preview} alt="I&R" className="h-16 w-16 object-contain" />
             </div>
             {/* Wax drips */}
             <div className="absolute top-full left-1/2 transform -translate-x-1/2 w-4 h-3 bg-gradient-to-b from-white to-transparent rounded-b-full opacity-70"/>
