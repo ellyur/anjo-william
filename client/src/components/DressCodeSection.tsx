@@ -47,7 +47,6 @@ const DressCodeSection = () => {
                     <h3 className="text-xl font-display font-medium text-foreground mb-4 relative z-10">
                       FOR ENTOURAGE
                     </h3>
-                    <p className="text-sm text-foreground/80 mb-3">(Principal Sponsors & Wedding Party)</p>
                   </div>
                 </motion.div>
                 <motion.img 
