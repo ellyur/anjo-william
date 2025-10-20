@@ -5,7 +5,7 @@ const EntourageSection = () => {
     <motion.section 
       id="entourage" 
       className="py-12 px-4 relative overflow-hidden"
-      style={{ backgroundColor: 'hsl(130, 20%, 96%)' }}
+      style={{ backgroundColor: 'hsl(345, 40%, 97%)' }}
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 1, delay: 8.5 }}

@@ -2,85 +2,85 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Modern Elegant Design System - White & Sage Green */
+/* Modern Elegant Design System - Burgundy & Navy Blue */
 
 @layer base {
   :root {
-    /* 70-20-10 Color Rule: Elegant White & Sage Green Theme */
+    /* 70-20-10 Color Rule: Elegant Burgundy & Navy Blue Theme */
     
     /* 70% PRIMARY - Pure White Background */
     --background: 0 0% 100%; /* Pure white background */
-    --foreground: 130 20% 40%; /* Sage green text */
+    --foreground: 345 63% 40%; /* Burgundy text */
 
     /* Card Colors - Primary Palette */
-    --card: 130 15% 98%; /* Very light sage cards */
-    --card-foreground: 130 20% 40%; /* Sage green text on cards */
+    --card: 345 40% 98%; /* Very light burgundy cards */
+    --card-foreground: 345 63% 40%; /* Burgundy text on cards */
 
     /* Popover Colors - Primary Palette */
     --popover: 0 0% 100%; /* White popover */
-    --popover-foreground: 130 20% 40%; /* Sage green text */
+    --popover-foreground: 345 63% 40%; /* Burgundy text */
 
     /* Brand Color */
-    --brand: 130 20% 40%; /* Sage green - Main brand color */
+    --brand: 345 63% 40%; /* Burgundy - Main brand color */
     
-    /* 20% SECONDARY - Sage Green (Supporting) */
-    --primary: 130 20% 40%; /* Sage green primary */
-    --primary-foreground: 0 0% 100%; /* White text on sage green */
+    /* 20% SECONDARY - Navy Blue (Components & Icons) */
+    --primary: 230 45% 30%; /* Navy blue primary */
+    --primary-foreground: 0 0% 100%; /* White text on navy */
 
     /* Secondary Colors - Supporting Palette */
-    --secondary: 130 18% 50%; /* Lighter sage secondary */
-    --secondary-foreground: 0 0% 100%; /* White text on sage */
+    --secondary: 230 40% 40%; /* Lighter navy secondary */
+    --secondary-foreground: 0 0% 100%; /* White text on navy */
 
     /* Muted Colors - Supporting Palette */
-    --muted: 130 15% 95%; /* Light sage muted */
-    --muted-foreground: 130 18% 45%; /* Medium sage text */
+    --muted: 230 30% 95%; /* Light navy muted */
+    --muted-foreground: 230 35% 45%; /* Medium navy text */
 
-    /* 10% ACCENT - Sage Green Accent (Standout Elements & CTAs) */
-    --accent: 130 20% 40%; /* Sage green accent */
+    /* 10% ACCENT - Navy Blue Accent (Standout Elements & CTAs) */
+    --accent: 230 45% 30%; /* Navy blue accent */
     --accent-foreground: 0 0% 100%; /* White text */
 
-    /* Sage/Special Accent - for CTAs and highlights */
-    --gold: 130 20% 40%; /* Sage green for buttons */
-    --gold-foreground: 0 0% 100%; /* White text on sage green */
+    /* Gold/Special Accent - Burgundy for headers & highlights */
+    --gold: 345 63% 40%; /* Burgundy for headers */
+    --gold-foreground: 0 0% 100%; /* White text on burgundy */
     
-    /* Bright Sage - for emphasis */
-    --gold-bright: 130 20% 50%; /* Slightly lighter sage */
+    /* Bright Burgundy - for emphasis */
+    --gold-bright: 345 63% 50%; /* Slightly lighter burgundy */
 
     /* Natural Earth Palette - Soft accents */
-    --rose-gold: 130 15% 92%; /* Soft light sage */
-    --rose-gold-dark: 130 15% 85%; /* Darker light sage */
-    --amber-glow: 130 15% 80%; /* Medium light sage */
-    --warm-light: 130 15% 90%; /* Warm light sage */
+    --rose-gold: 345 40% 92%; /* Soft light burgundy */
+    --rose-gold-dark: 345 40% 85%; /* Darker light burgundy */
+    --amber-glow: 230 30% 80%; /* Medium light navy */
+    --warm-light: 345 40% 90%; /* Warm light burgundy */
 
     /* Natural Accents Palette - Organic colors */
-    --city-blue: 130 15% 75%; /* Sage accent */
-    --city-cyan: 130 15% 70%; /* Sage accent */
-    --city-amber: 130 15% 65%; /* Sage accent */
-    --city-purple: 130 15% 60%; /* Medium sage */
+    --city-blue: 230 30% 75%; /* Navy accent */
+    --city-cyan: 230 30% 70%; /* Navy accent */
+    --city-amber: 345 40% 65%; /* Burgundy accent */
+    --city-purple: 230 30% 60%; /* Medium navy */
 
     /* Destructive */
     --destructive: 0 65% 50%;
     --destructive-foreground: 0 0% 100%;
 
     /* Borders & Inputs */
-    --border: 130 15% 90%; /* Light sage border */
-    --input: 130 15% 98%; /* Very light sage input */
-    --ring: 130 20% 40%; /* Sage green accent ring */
+    --border: 230 25% 90%; /* Light navy border */
+    --input: 230 20% 98%; /* Very light navy input */
+    --ring: 230 45% 30%; /* Navy blue accent ring */
 
     /* Border Radius */
     --radius: 0.75rem;
 
-    /* White & Sage Gradients */
-    --gradient-elegant: linear-gradient(135deg, hsl(0, 0%, 100%), hsl(130, 15%, 98%));
-    --gradient-gold: linear-gradient(135deg, hsl(130, 20%, 40%), hsl(130, 18%, 50%));
-    --gradient-night: linear-gradient(180deg, hsl(0, 0%, 100%) 0%, hsl(130, 15%, 98%) 100%);
-    --gradient-bokeh: radial-gradient(ellipse at center, hsl(130, 20%, 40%) 0%, transparent 60%);
+    /* Burgundy & Navy Gradients */
+    --gradient-elegant: linear-gradient(135deg, hsl(0, 0%, 100%), hsl(230, 30%, 98%));
+    --gradient-gold: linear-gradient(135deg, hsl(345, 63%, 40%), hsl(230, 45%, 30%));
+    --gradient-night: linear-gradient(180deg, hsl(0, 0%, 100%) 0%, hsl(230, 30%, 98%) 100%);
+    --gradient-bokeh: radial-gradient(ellipse at center, hsl(230, 45%, 30%) 0%, transparent 60%);
 
-    /* Elegant Sage Shadows */
-    --shadow-elegant: 0 20px 50px -10px rgba(82, 122, 92, 0.15);
-    --shadow-soft: 0 10px 30px -5px rgba(82, 122, 92, 0.1);
-    --shadow-warm: 0 15px 40px -8px rgba(82, 122, 92, 0.12);
-    --shadow-glow: 0 0 30px rgba(82, 122, 92, 0.2);
+    /* Elegant Navy & Burgundy Shadows */
+    --shadow-elegant: 0 20px 50px -10px rgba(31, 47, 91, 0.15);
+    --shadow-soft: 0 10px 30px -5px rgba(31, 47, 91, 0.1);
+    --shadow-warm: 0 15px 40px -8px rgba(128, 0, 32, 0.12);
+    --shadow-glow: 0 0 30px rgba(31, 47, 91, 0.2);
 
     /* Elegant Typography Scale */
     --font-display: 'Boska', 'Cormorant Garamond', serif; /* Headers - Boska 700 */
@@ -92,14 +92,14 @@
     --transition-elegant: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
     --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
 
-    --sidebar-background: 130 15% 98%;
-    --sidebar-foreground: 130 20% 40%;
-    --sidebar-primary: 130 20% 40%;
+    --sidebar-background: 230 30% 98%;
+    --sidebar-foreground: 230 45% 30%;
+    --sidebar-primary: 230 45% 30%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 130 20% 50%;
+    --sidebar-accent: 230 40% 40%;
     --sidebar-accent-foreground: 0 0% 100%;
-    --sidebar-border: 130 15% 90%;
-    --sidebar-ring: 130 20% 40%;
+    --sidebar-border: 230 25% 90%;
+    --sidebar-ring: 230 45% 30%;
   }
 
   /* Custom Wedding Animations */
@@ -145,10 +145,10 @@
 
   @keyframes goldGlow {
     0%, 100% {
-      box-shadow: 0 0 20px rgba(82, 122, 92, 0.2);
+      box-shadow: 0 0 20px rgba(31, 47, 91, 0.2);
     }
     50% {
-      box-shadow: 0 0 40px rgba(82, 122, 92, 0.3);
+      box-shadow: 0 0 40px rgba(31, 47, 91, 0.3);
     }
   }
 
@@ -296,7 +296,7 @@
   }
 
   .hover-glow:hover {
-    box-shadow: 0 0 30px rgba(82, 122, 92, 0.3);
+    box-shadow: 0 0 30px rgba(31, 47, 91, 0.3);
   }
 
   .gold-underline {
@@ -306,7 +306,7 @@
   .gold-underline::after {
     content: '';
     @apply absolute bottom-0 left-0 h-0.5;
-    background-color: hsl(130, 20%, 40%);
+    background-color: hsl(345, 63%, 40%);
     width: 0;
     transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
   }
@@ -343,7 +343,7 @@
     background: rgba(255, 255, 255, 0.85);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
-    border: 1px solid rgba(82, 122, 92, 0.1);
+    border: 1px solid rgba(31, 47, 91, 0.1);
   }
 
   /* Clean Mobile Styles */
@@ -413,12 +413,12 @@
   }
 
   ::-webkit-scrollbar-thumb {
-    background-color: rgba(82, 122, 92, 0.3);
+    background-color: rgba(31, 47, 91, 0.3);
     @apply rounded-full;
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background-color: rgba(82, 122, 92, 0.5);
+    background-color: rgba(31, 47, 91, 0.5);
   }
 
   /* Remove any unwanted borders */
@@ -446,7 +446,7 @@
     outline-offset: 2px;
   }
 
-  /* Modern Sage Green Button with Glow */
+  /* Modern Navy Blue Button with Glow */
   .shadow__btn {
     padding: 10px 20px;
     border: none;
@@ -459,7 +459,7 @@
     transition: 0.5s;
     transition-property: box-shadow;
     background: hsl(var(--primary));
-    box-shadow: 0 0 25px rgba(82, 122, 92, 0.3);
+    box-shadow: 0 0 25px rgba(31, 47, 91, 0.3);
   }
 
   .shadow__btn:hover {
@@ -525,10 +525,10 @@
     animation-play-state: paused;
   }
 
-  /* Alternating Section Backgrounds - White & Sage Theme */
+  /* Alternating Section Backgrounds - Burgundy & Navy Theme */
   .section-pastel-blue {
-    background-color: hsl(0, 0%, 100%);
-    color: hsl(130, 20%, 40%);
+    background-color: hsl(230, 35%, 98%);
+    color: hsl(345, 63%, 40%);
     position: relative;
     overflow: hidden;
   }
@@ -539,8 +539,8 @@
   }
 
   .section-hard-blue {
-    background: linear-gradient(135deg, hsl(0, 0%, 100%), hsl(130, 15%, 98%));
-    color: hsl(130, 20%, 40%);
+    background: linear-gradient(135deg, hsl(345, 40%, 98%), hsl(230, 35%, 98%));
+    color: hsl(345, 63%, 40%);
     position: relative;
     overflow: hidden;
   }
