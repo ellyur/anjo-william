@@ -8,8 +8,8 @@
   :root {
     /* 70-20-10 Color Rule: Elegant Burgundy & Navy Blue Theme */
     
-    /* 70% PRIMARY - Pure White Background */
-    --background: 0 0% 100%; /* Pure white background */
+    /* 70% PRIMARY - Subtle Burgundy-Navy Background */
+    --background: 285 20% 98%; /* Very light burgundy-navy blend (almost white) */
     --foreground: 345 63% 40%; /* Burgundy text */
 
     /* Card Colors - Primary Palette */
@@ -188,7 +188,7 @@
   body {
     @apply text-foreground font-body;
     font-family: var(--font-body);
-    background-color: hsl(0, 0%, 100%);
+    background-color: hsl(285, 20%, 98%);
     position: relative;
     min-height: 100vh;
     margin: 0;
