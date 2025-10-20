@@ -5,10 +5,10 @@ import { X } from 'lucide-react';
 
 // Prenup photos
 import prenup1 from '@assets/prenup_1760696719364.jpg';
-import prenup2 from '@assets/loveStory3_1760696719366.jpg';
-import prenup3 from '@assets/lovestory2_1760696719369.jpg';
+import prenup2 from '@assets/lovestory3_1760973878049.jpg';
+import prenup3 from '@assets/lovestory2_1760973878048.jpg';
 import prenup4 from '@assets/beloved_1760696719370.jpg';
-import prenup5 from '@assets/lovestory1_1760696719372.jpg';
+import prenup5 from '@assets/lovestory1_1760973878047.png';
 import prenup6 from '@assets/photo_2025-10-17_18-19-49 (2)_1760696719367.jpg';
 import prenup7 from '@assets/photo_2025-10-17_18-19-49_1760696719368.jpg';
 import prenup8 from '@assets/image-loop_1760696719372.jpg';
