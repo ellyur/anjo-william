@@ -47,31 +47,31 @@ const EntourageSection = () => {
           {/* Principal Sponsors - MEN LEFT, WOMEN RIGHT */}
           <div>
             <h3 className="font-display italic text-lg text-primary mb-4" data-testid="heading-principal-sponsors">Principal Sponsors</h3>
-            <div className="grid grid-cols-2 gap-x-8 gap-y-0.5">
-              <p className="text-primary/80 font-normal italic text-xs">Atty. Hernando B. Perez</p>
-              <p className="text-primary/80 font-normal italic text-xs">Prof. Mariflor J. Gatchalian, RPsy</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mr. Adriano T. Anonuevo Jr.</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mrs. Lina B. Anonuevo</p>
-              <p className="text-primary/80 font-normal italic text-xs">Dr. Gerald G. Alday</p>
-              <p className="text-primary/80 font-normal italic text-xs">Dr. Rosvilinda M. Ozaeta</p>
-              <p className="text-primary/80 font-normal italic text-xs">Ret. Pltcol. Ruben N. Perico</p>
-              <p className="text-primary/80 font-normal italic text-xs">Dr. Lovelyn T. Matienzo</p>
-              <p className="text-primary/80 font-normal italic text-xs">Hon. Rosendo R. Eguia</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mrs. Mary Grace L. Eguia</p>
-              <p className="text-primary/80 font-normal italic text-xs">Dr. Roberto B. Rodriguez</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mrs. Nympha H. Rodriguez</p>
-              <p className="text-primary/80 font-normal italic text-xs">Dr. Jesus V. Fernandez</p>
-              <p className="text-primary/80 font-normal italic text-xs">Dr. Maria Rowena P. Fernandez</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mr. Ruel M. Jabal</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mrs. Arlene G. Jabal</p>
-              <p className="text-primary/80 font-normal italic text-xs">Hon. Atty. Galeleo P. Angeles</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mrs. Nellie S. Anonuevo</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mr. Illuminado A. Soriano III</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mrs. Eva G. Soriano</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mr. Larry H. Valencia</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mrs. Arissa U. Navidad</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mr. Alex N. Latorre</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mrs. Ana Rowena D. De Villa</p>
+            <div className="grid grid-cols-2 gap-x-4 gap-y-0.5 md:gap-x-8">
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Atty. Hernando B. Perez</p>
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Prof. Mariflor J. Gatchalian, RPsy</p>
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Mr. Adriano T. Anonuevo Jr.</p>
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Mrs. Lina B. Anonuevo</p>
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Dr. Gerald G. Alday</p>
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Dr. Rosvilinda M. Ozaeta</p>
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Ret. Pltcol. Ruben N. Perico</p>
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Dr. Lovelyn T. Matienzo</p>
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Hon. Rosendo R. Eguia</p>
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Mrs. Mary Grace L. Eguia</p>
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Dr. Roberto B. Rodriguez</p>
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Mrs. Nympha H. Rodriguez</p>
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Dr. Jesus V. Fernandez</p>
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Dr. Maria Rowena P. Fernandez</p>
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Mr. Ruel M. Jabal</p>
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Mrs. Arlene G. Jabal</p>
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Hon. Atty. Galeleo P. Angeles</p>
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Mrs. Nellie S. Anonuevo</p>
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Mr. Illuminado A. Soriano III</p>
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Mrs. Eva G. Soriano</p>
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Mr. Larry H. Valencia</p>
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Mrs. Arissa U. Navidad</p>
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Mr. Alex N. Latorre</p>
+              <p className="text-primary/80 font-normal italic text-[10px] md:text-xs leading-tight">Mrs. Ana Rowena D. De Villa</p>
             </div>
           </div>
 
@@ -89,7 +89,6 @@ const EntourageSection = () => {
 
           {/* Secondary Sponsors - 3 COLUMNS */}
           <div>
-            <h3 className="font-display italic text-lg text-primary mb-4" data-testid="heading-secondary-sponsors">Secondary Sponsors</h3>
             <div className="grid grid-cols-3 gap-6">
               <div data-testid="section-candle">
                 <h4 className="font-semibold italic text-xs text-primary mb-1">Candle</h4>
