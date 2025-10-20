@@ -196,14 +196,22 @@ const RusticInvitationReveal = ({ animationsEnabled }: RusticInvitationRevealPro
         <div className="absolute -bottom-4 left-1/2 transform -translate-x-1/2">
           <div className="relative">
             <svg width="60" height="60" viewBox="0 0 60 60">
-              <circle cx="30" cy="30" r="28" fill="#7a9f7f" opacity="0.9"/>
-              <circle cx="30" cy="30" r="24" fill="#88a580"/>
+              <defs>
+                <radialGradient id="waxGradient" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" style={{ stopColor: '#8B1538', stopOpacity: 1 }} />
+                  <stop offset="50%" style={{ stopColor: '#6B1229', stopOpacity: 1 }} />
+                  <stop offset="100%" style={{ stopColor: '#001f3f', stopOpacity: 1 }} />
+                </radialGradient>
+              </defs>
+              <circle cx="30" cy="30" r="28" fill="url(#waxGradient)" opacity="0.95"/>
+              <circle cx="30" cy="30" r="24" fill="url(#waxGradient)" opacity="0.8"/>
             </svg>
             <div className="absolute inset-0 flex items-center justify-center">
               <img src={Gemini_Generated_Image_w3m1biw3m1biw3m1_removebg_preview} alt="I&R" className="h-16 w-16 object-contain" />
             </div>
             {/* Wax drips */}
-            <div className="absolute top-full left-1/2 transform -translate-x-1/2 w-4 h-3 bg-gradient-to-b from-white to-transparent rounded-b-full opacity-70"/>
+            <div className="absolute top-full left-1/2 transform -translate-x-1/2 w-4 h-3 bg-gradient-to-b from-burgundy to-transparent rounded-b-full opacity-70"
+                 style={{ background: 'linear-gradient(to bottom, #8B1538, transparent)' }}/>
           </div>
         </div>
       </div>
