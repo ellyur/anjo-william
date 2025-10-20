@@ -44,6 +44,37 @@ const EntourageSection = () => {
             <p className="text-primary/80 font-normal italic text-xs">Teresita T. Añonuevo</p>
           </div>
 
+          {/* Principal Sponsors - MEN LEFT, WOMEN RIGHT */}
+          <div>
+            <h3 className="font-display italic text-lg text-primary mb-4" data-testid="heading-principal-sponsors">Principal Sponsors</h3>
+            <div className="grid grid-cols-2 gap-x-8 gap-y-0.5">
+              <p className="text-primary/80 font-normal italic text-xs">Atty. Hernando B. Perez</p>
+              <p className="text-primary/80 font-normal italic text-xs">Prof. Mariflor J. Gatchalian, RPsy</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mr. Adriano T. Anonuevo Jr.</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mrs. Lina B. Anonuevo</p>
+              <p className="text-primary/80 font-normal italic text-xs">Dr. Gerald G. Alday</p>
+              <p className="text-primary/80 font-normal italic text-xs">Dr. Rosvilinda M. Ozaeta</p>
+              <p className="text-primary/80 font-normal italic text-xs">Ret. Pltcol. Ruben N. Perico</p>
+              <p className="text-primary/80 font-normal italic text-xs">Dr. Lovelyn T. Matienzo</p>
+              <p className="text-primary/80 font-normal italic text-xs">Hon. Rosendo R. Eguia</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mrs. Mary Grace L. Eguia</p>
+              <p className="text-primary/80 font-normal italic text-xs">Dr. Roberto B. Rodriguez</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mrs. Nympha H. Rodriguez</p>
+              <p className="text-primary/80 font-normal italic text-xs">Dr. Jesus V. Fernandez</p>
+              <p className="text-primary/80 font-normal italic text-xs">Dr. Maria Rowena P. Fernandez</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mr. Ruel M. Jabal</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mrs. Arlene G. Jabal</p>
+              <p className="text-primary/80 font-normal italic text-xs">Hon. Atty. Galeleo P. Angeles</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mrs. Nellie S. Anonuevo</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mr. Illuminado A. Soriano III</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mrs. Eva G. Soriano</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mr. Larry H. Valencia</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mrs. Arissa U. Navidad</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mr. Alex N. Latorre</p>
+              <p className="text-primary/80 font-normal italic text-xs">Mrs. Ana Rowena D. De Villa</p>
+            </div>
+          </div>
+
           {/* Best Man & Maid of Honor - MEN LEFT, WOMEN RIGHT */}
           <div className="grid grid-cols-2 gap-8">
             <div data-testid="section-best-man">
@@ -93,37 +124,6 @@ const EntourageSection = () => {
               <p className="text-primary/80 font-normal italic text-xs">Kysia G. Perono</p>
               <p className="text-primary/80 font-normal italic text-xs">Renalee M. Tatlonghari</p>
               <p className="text-primary/80 font-normal italic text-xs">Donna Mae A. De Villa</p>
-            </div>
-          </div>
-
-          {/* Principal Sponsors - MEN LEFT, WOMEN RIGHT */}
-          <div>
-            <h3 className="font-display italic text-lg text-primary mb-4" data-testid="heading-principal-sponsors">Principal Sponsors</h3>
-            <div className="grid grid-cols-2 gap-x-8 gap-y-0.5">
-              <p className="text-primary/80 font-normal italic text-xs">Atty. Hernando B. Perez</p>
-              <p className="text-primary/80 font-normal italic text-xs">Prof. Mariflor J. Gatchalian, RPsy</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mr. Adriano T. Anonuevo Jr.</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mrs. Lina B. Anonuevo</p>
-              <p className="text-primary/80 font-normal italic text-xs">Dr. Gerald G. Alday</p>
-              <p className="text-primary/80 font-normal italic text-xs">Dr. Rosvilinda M. Ozaeta</p>
-              <p className="text-primary/80 font-normal italic text-xs">Ret. Pltcol. Ruben N. Perico</p>
-              <p className="text-primary/80 font-normal italic text-xs">Dr. Lovelyn T. Matienzo</p>
-              <p className="text-primary/80 font-normal italic text-xs">Hon. Rosendo R. Eguia</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mrs. Mary Grace L. Eguia</p>
-              <p className="text-primary/80 font-normal italic text-xs">Dr. Roberto B. Rodriguez</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mrs. Nympha H. Rodriguez</p>
-              <p className="text-primary/80 font-normal italic text-xs">Dr. Jesus Fernandez</p>
-              <p className="text-primary/80 font-normal italic text-xs">Dr. Rowena Fernadez</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mr. Ruel M. Jabal</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mrs. Arlene G. Jabal</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mrs. Nellie S. Anonuevo</p>
-              <p className="text-primary/80 font-normal italic text-xs">Hon. Atty. Galeleo P. Angeles</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mr. Illuminado A. Soriano III</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mrs. Eva G. Soriano</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mr. Larry H. Valencia</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mrs. Arissa U. Navidad</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mr. Alex N. Latorre</p>
-              <p className="text-primary/80 font-normal italic text-xs">Mrs. Ana Rowena De Villa</p>
             </div>
           </div>
 
