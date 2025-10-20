@@ -198,13 +198,13 @@ const RusticInvitationReveal = ({ animationsEnabled }: RusticInvitationRevealPro
             <svg width="60" height="60" viewBox="0 0 60 60">
               <defs>
                 <radialGradient id="waxGradient" cx="50%" cy="50%" r="50%">
-                  <stop offset="0%" style={{ stopColor: '#8B1538', stopOpacity: 1 }} />
-                  <stop offset="50%" style={{ stopColor: '#6B1229', stopOpacity: 1 }} />
-                  <stop offset="100%" style={{ stopColor: '#001f3f', stopOpacity: 1 }} />
+                  <stop offset="0%" style={{ stopColor: '#C8577A', stopOpacity: 0.6 }} />
+                  <stop offset="50%" style={{ stopColor: '#9B4F72', stopOpacity: 0.7 }} />
+                  <stop offset="100%" style={{ stopColor: '#4A6FA5', stopOpacity: 0.75 }} />
                 </radialGradient>
               </defs>
-              <circle cx="30" cy="30" r="28" fill="url(#waxGradient)" opacity="0.95"/>
-              <circle cx="30" cy="30" r="24" fill="url(#waxGradient)" opacity="0.8"/>
+              <circle cx="30" cy="30" r="28" fill="url(#waxGradient)" opacity="0.5"/>
+              <circle cx="30" cy="30" r="24" fill="url(#waxGradient)" opacity="0.4"/>
             </svg>
             <div className="absolute inset-0 flex items-center justify-center">
               <img src={Gemini_Generated_Image_w3m1biw3m1biw3m1_removebg_preview} alt="I&R" className="h-16 w-16 object-contain" />
