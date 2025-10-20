@@ -7,6 +7,8 @@ import image_removebg_preview__5_ from "@assets/image-removebg-preview (5).png";
 
 import image_removebg_preview__7_ from "@assets/image-removebg-preview (7).png";
 
+import Gemini_Generated_Image_w3m1biw3m1biw3m1_removebg_preview from "@assets/Gemini_Generated_Image_w3m1biw3m1biw3m1-removebg-preview.png";
+
 const Navigation = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [activeSection, setActiveSection] = useState('');
@@ -110,7 +112,7 @@ const Navigation = () => {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <img src={image_removebg_preview__7_} alt="I&R" className="h-12 w-12 object-contain" />
+            <img src={Gemini_Generated_Image_w3m1biw3m1biw3m1_removebg_preview} alt="I&R" className="h-12 w-12 object-contain" />
           </div>
 
           {/* Desktop Navigation */}
